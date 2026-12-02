@@ -7,6 +7,12 @@ const scotlandLottoData = {
         // Format: { date: "YYYY-MM-DD", draw: XXX, numbers: [X,X,X,X], time: "18:57" }
 
         {
+            date: "2026-12-02",
+            draw: 564,
+            numbers: [2, 0, 1, 4],
+            time: "11:30"
+        },
+        {
             date: "2026-12-01",
             draw: 563,
             numbers: [4, 7, 7, 8],
@@ -40,12 +46,6 @@ const scotlandLottoData = {
             date: "2026-11-26",
             draw: 558,
             numbers: [7, 8, 0, 8],
-            time: "11:30"
-        },
-        {
-            date: "2026-11-25",
-            draw: 557,
-            numbers: [4, 2, 2, 7],
             time: "11:30"
         }
         // IMPORTANT: Keep only 30 entries maximum
