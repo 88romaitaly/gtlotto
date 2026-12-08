@@ -8,6 +8,12 @@ const albaniaLottoData = {
     results: [
 
         {
+            date: "2026-12-08",
+            draw: 673,
+            numbers: 9, 9, 5, 6],
+            time: "14:00"
+        },
+        {
             date: "2026-12-07",
             draw: 672,
             numbers: 4, 4, 8, 2],
@@ -59,12 +65,6 @@ const albaniaLottoData = {
             date: "2026-11-29",
             draw: 664,
             numbers: 1, 5, 9, 5],
-            time: "14:00"
-        },
-        {
-            date: "2026-11-28",
-            draw: 663,
-            numbers: 7, 7, 1, 5],
             time: "14:00"
         }
         // IMPORTANT: Keep only 30 entries maximum
