@@ -13,6 +13,12 @@ const asmatLottoData = {
 
         
         {
+            date: "2026-11-08",
+            draw: 434,
+            numbers: [2, 1, 4, 7],
+            time: "15:00"
+        },
+        {
             date: "2026-11-07",
             draw: 433,
             numbers: [5, 4, 5, 1],
@@ -46,12 +52,6 @@ const asmatLottoData = {
             date: "2026-11-02",
             draw: 428,
             numbers: [3, 1, 9, 9],
-            time: "15:00"
-        },
-        {
-            date: "2026-11-01",
-            draw: 427,
-            numbers: [8, 9, 2, 9],
             time: "15:00"
         }
         // December 2025 - Example continuation
