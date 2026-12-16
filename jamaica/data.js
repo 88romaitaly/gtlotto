@@ -13,13 +13,13 @@ const jamaicaLottoData = {
         
         {
             date: "2026-12-17",
-            draw: 719,
+            draw: 721,
             numbers: [1, 5, 3, 2],
             time: "17:00"
         },
         {
             date: "2026-12-16",
-            draw: 719,
+            draw: 720,
             numbers: [9, 7, 2, 8],
             time: "17:00"
         },
