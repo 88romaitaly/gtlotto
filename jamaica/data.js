@@ -12,6 +12,18 @@ const jamaicaLottoData = {
         // November 2026 - Example data
         
         {
+            date: "2026-12-17",
+            draw: 719,
+            numbers: [1, 5, 3, 2],
+            time: "17:00"
+        },
+        {
+            date: "2026-12-16",
+            draw: 719,
+            numbers: [9, 7, 2, 8],
+            time: "17:00"
+        },
+        {
             date: "2026-12-15",
             draw: 719,
             numbers: [4, 0, 1, 5],
