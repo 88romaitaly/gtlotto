@@ -5,6 +5,7 @@ const guangzhouLottoData = {
         
 
         // Data untuk DESEMBER 2026
+        { date: "2026-12-25", numbers: [6, 3, 0, 4] },
         { date: "2026-12-24", numbers: [3, 6, 3, 4] },
         { date: "2026-12-23", numbers: [5, 0, 3, 3] },
         { date: "2026-12-22", numbers: [4, 1, 2, 7] },
