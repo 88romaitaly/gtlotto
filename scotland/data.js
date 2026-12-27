@@ -7,6 +7,12 @@ const scotlandLottoData = {
         // Format: { date: "YYYY-MM-DD", draw: XXX, numbers: [X,X,X,X], time: "18:57" }
 
         {
+            date: "2026-12-26",
+            draw: 588,
+            numbers: [1, 1, 2, 4],
+            time: "11:30"
+        },
+        {
             date: "2026-12-25",
             draw: 587,
             numbers: [8, 4, 8, 1],
