@@ -8,6 +8,12 @@ const albaniaLottoData = {
     results: [
 
         {
+            date: "2026-12-28",
+            draw: 691,
+            numbers: 5, 7, 0, 5],
+            time: "14:00"
+        },
+        {
             date: "2026-12-27",
             draw: 690,
             numbers: 0, 3, 4, 0],
