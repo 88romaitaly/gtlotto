@@ -12,6 +12,15 @@ const asmatLottoData = {
         // January 2026 - Example data
 
 
+        
+        },
+        {
+            date: "2026-12-29",
+            draw: 454,
+            numbers: [5, 6, 6, 1],
+            time: "15:00"
+        
+        },
         },
         {
             date: "2026-12-28",
