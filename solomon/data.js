@@ -8,6 +8,10 @@ const lotteryData = {
         // 2026
         
         {
+            date: "2026-12-29",
+            numbers: [6, 2, 0, 1]
+        },
+        {
             date: "2026-12-28",
             numbers: [6, 9, 2, 4]
         },
