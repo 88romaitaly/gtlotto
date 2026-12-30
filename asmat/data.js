@@ -21,7 +21,7 @@ const asmatLottoData = {
             time: "15:00"
         
         
-        },
+        
         },
         {
             date: "2026-12-29",
