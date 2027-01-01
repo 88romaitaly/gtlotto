@@ -9,9 +9,21 @@ const asmatLottoData = {
         // New entries go at the TOP
         // Format: { date: "YYYY-MM-DD", draw: XXX, numbers: [X,X,X,X], time: "15:00" }
         
-        // January 2026 - Example data
+        // January 2027 - Example data
 
 
+        
+        },
+        {
+            date: "2027-01-01",
+            draw: 457,
+            numbers: [5, 8, 7, 8],
+            time: "15:00"
+        
+        
+        
+        
+        
         
         },
         {
