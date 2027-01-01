@@ -5,8 +5,12 @@
 const lotteryData = {
     // Array of results - MAX 30 ENTRIES
     results: [
-        // 2026
+        // 2027
         
+        {
+            date: "2027-01-01",
+            numbers: [3, 9, 1, ]
+        },
         {
             date: "2026-12-31",
             numbers: [9, 0, 1, 6]
