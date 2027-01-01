@@ -9,12 +9,12 @@ const jamaicaLottoData = {
         // New entries go at the TOP
         // Format: { date: "YYYY-MM-DD", draw: XXX, numbers: [X,X,X,X], time: "17:00" }
         
-        // November 2026 - Example data
+        // JANUARY 202 - Example data
         
         {
-            date: "2026-12-31",
-            draw: 735,
-            numbers: [0, 0, 3, 7],
+            date: "2027-01-01",
+            draw: 736,
+            numbers: [5, 1, 4, 0],
             time: "17:00"
         },
         {
