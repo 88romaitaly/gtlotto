@@ -4,8 +4,8 @@ const guangzhouLottoData = {
     drawHistory: [
         
 
-        // Data untuk DESEMBER 2026
-        { date: "2026-12-31", numbers: [8, 1, 4, 1] },
+        // Data untuk JANUARY 2027
+        { date: "2027-11-01", numbers: [7, 5, 0, 8] },
         { date: "2026-12-30", numbers: [7, 7, 9, 6] },
         { date: "2026-12-29", numbers: [2, 9, 7, 7] },
         { date: "2026-12-28", numbers: [9, 8, 1, 9] },
